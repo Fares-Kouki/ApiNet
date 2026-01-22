@@ -1,0 +1,14 @@
+@baseUrl = http://localhost:5071
+
+### Login as admin
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@local",
+  "password": "Password1!"
+}
+
+### Search books (public)
+GET {{baseUrl}}/api/books
+

@@ -1,0 +1,7 @@
+Ce fichier existe pour indiquer que les migrations EF Core doivent être générées via:
+
+  dotnet tool install --global dotnet-ef
+  dotnet ef migrations add InitialCreate --project src/Library.Infrastructure --startup-project src/Library.WebApi
+  dotnet ef database update --startup-project src/Library.WebApi
+
+Le projet est prêt, mais les migrations ne sont pas générées dans ce workspace.
